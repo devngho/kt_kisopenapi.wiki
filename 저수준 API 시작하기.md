@@ -13,7 +13,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.github.devngho:kt_kisopenapi-jvm:{version}")
+    implementation("io.github.devngho:kt_kisopenapi:{version}")
     // ...
 }
 ```
