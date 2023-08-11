@@ -3,9 +3,9 @@
 Kotlin을 사용하나, Java로도 가능합니다.
 
 ## 시작하기 전에
-가능하면 레이어 API로 접근하는 것을 추천합니다.
+가능하면 이 API를 사용하지 않고, 보다 직관적인 추상화된 API로 접근하는 것을 추천합니다.
 ## 불러오기
-Gradle 기준입니다.
+Gradle를 사용합니다.
 ```kotlin
 repositories {
     mavenCentral()
